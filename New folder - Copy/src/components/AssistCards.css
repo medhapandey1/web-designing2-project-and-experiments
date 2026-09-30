@@ -1,0 +1,114 @@
+.section {
+  padding: 70px 40px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  color: var(--deep-green);
+  margin-bottom: 44px;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 3px;
+  margin: 14px auto 0;
+  background: linear-gradient(90deg, var(--gold), var(--gold-deep));
+  border-radius: 2px;
+}
+
+.assist-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 26px;
+}
+
+@media (max-width: 960px) {
+  .assist-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .assist-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.assist-card {
+  position: relative;
+  background: var(--cream-card);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-plant {
+  position: absolute;
+  right: 6px;
+  bottom: 4px;
+  width: 42px;
+  height: 42px;
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+.assist-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 34px rgba(22, 49, 28, 0.22);
+}
+
+.assist-head {
+  padding: 16px;
+  text-align: center;
+  font-weight: 600;
+  color: #fff;
+  font-size: 1.02rem;
+}
+
+.assist-head.green {
+  background: linear-gradient(135deg, var(--deep-green-3), var(--deep-green));
+}
+
+.assist-head.gold {
+  background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+  color: #3a2205;
+}
+
+.assist-body {
+  padding: 26px 22px;
+  text-align: center;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 22px;
+}
+
+.assist-body p {
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.assist-btn {
+  align-self: center;
+  padding: 9px 20px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  color: #fff;
+  background: var(--deep-green-3);
+}
+
+.assist-btn.gold {
+  background: var(--gold-deep);
+}
+

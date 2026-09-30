@@ -1,0 +1,148 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 14px 40px;
+  background: linear-gradient(180deg, var(--deep-green-2), var(--deep-green));
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.25);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.brand-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #f7f1de;
+  white-space: nowrap;
+  font-family: var(--font-display);
+}
+
+.brand-name em {
+  font-style: normal;
+  color: var(--gold-light);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+  flex-wrap: wrap;
+}
+
+.nav a {
+  font-size: 0.95rem;
+  color: #e7e1c7;
+  letter-spacing: 0.02em;
+  padding-bottom: 4px;
+  white-space: nowrap;
+  transition: color 0.15s ease;
+}
+
+.nav a.active {
+  color: var(--gold);
+  border-bottom: 2px solid var(--gold);
+}
+
+.nav a:hover {
+  color: var(--gold-light);
+}
+
+.lang-drop {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #e7e1c7;
+  font-size: 0.95rem;
+}
+
+.lang-drop .caret {
+  font-size: 0.7rem;
+  color: var(--gold);
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-shrink: 0;
+}
+
+.lang-pill {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--gold);
+  border-radius: 6px;
+  overflow: hidden;
+  font-size: 0.75rem;
+}
+
+.lang-pill span {
+  padding: 5px 9px;
+}
+
+.lang-pill .en {
+  background: var(--gold);
+  color: var(--deep-green);
+  font-weight: 700;
+}
+
+.lang-pill .inhi {
+  color: #e7e1c7;
+}
+
+.btn-user {
+  padding: 10px 22px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  background: linear-gradient(180deg, var(--gold-light), var(--gold-deep));
+  color: #3a2205;
+  box-shadow: 0 4px 12px rgba(201, 127, 30, 0.45);
+  transition: transform 0.15s ease;
+}
+
+.btn-user:hover {
+  transform: translateY(-1px);
+}
+
+.nav-toggle {
+  display: none;
+  color: #f7f1de;
+  font-size: 1.6rem;
+}
+
+@media (max-width: 840px) {
+  .nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--deep-green);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 18px 26px;
+    gap: 16px;
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.3);
+  }
+  .nav.open {
+    display: flex;
+  }
+  .nav-toggle {
+    display: block;
+  }
+  .site-header {
+    padding: 14px 22px;
+  }
+}
+

@@ -1,0 +1,66 @@
+.source-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+@media (max-width: 760px) {
+  .source-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.source-card {
+  background: var(--cream-card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 6px 18px rgba(22, 49, 28, 0.08);
+}
+
+.source-card .flagline {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+
+.source-card .flag {
+  font-size: 1.15rem;
+}
+
+.source-card p {
+  font-size: 0.93rem;
+  color: var(--ink);
+  line-height: 1.55;
+  margin-bottom: 10px;
+}
+
+.source-card .link {
+  color: var(--deep-green-3);
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.source-card .src {
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  margin-bottom: 0;
+}
+
+.view-more {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.btn-outline-gold {
+  padding: 11px 28px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(180deg, var(--gold), var(--gold-deep));
+  box-shadow: 0 6px 16px rgba(201, 127, 30, 0.4);
+}

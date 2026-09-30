@@ -1,0 +1,66 @@
+:root {
+  /* ---- Design tokens, matched to the reference template ---- */
+  --deep-green: #16311c;
+  --deep-green-2: #1f4526;
+  --deep-green-3: #2b5a32;
+  --gold: #e2a13d;
+  --gold-deep: #c97f1e;
+  --gold-light: #f4cf85;
+  --cream: #f5edd7;
+  --cream-2: #efe4c4;
+  --cream-card: #fffdf6;
+  --ink: #26301f;
+  --ink-soft: #5b5a44;
+  --line: #ddd2ac;
+  --shadow: 0 10px 30px rgba(22, 49, 28, 0.18);
+  --font-display: "Playfair Display", serif;
+  --font-body: "Lora", serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--cream);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+img,
+svg {
+  display: block;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}

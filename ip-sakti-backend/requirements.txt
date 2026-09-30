@@ -1,0 +1,10 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+scikit-learn==1.5.2
+numpy==1.26.4
+
+# Optional — only needed if you set OPENAI_API_KEY / GEMINI_API_KEY.
+# Comment out if you're only using the built-in template fallback answer mode.
+openai==1.51.0
+google-generativeai==0.8.3

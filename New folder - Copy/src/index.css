@@ -1,0 +1,409 @@
+/* Enhanced Global Styles - Ayurvedic Aesthetic */
+
+:root {
+  /* ========== Primary Colors - Deep Greens ========== */
+  --deep-green: #16311c;
+  --deep-green-2: #1f4526;
+  --deep-green-3: #2b5a32;
+  --deep-green-4: #1a3d24;
+  
+  /* ========== Gold & Brass Tones ========== */
+  --gold: #e2a13d;
+  --gold-deep: #c97f1e;
+  --gold-light: #f4cf85;
+  --gold-pale: #f9e6b8;
+  --brass: #d4a835;
+  
+  /* ========== Cream & Beige ========== */
+  --cream: #f5edd7;
+  --cream-2: #efe4c4;
+  --cream-card: #fffdf6;
+  --cream-light: #faf4e2;
+  --beige: #e8dcc4;
+  
+  /* ========== Text Colors ========== */
+  --ink: #26301f;
+  --ink-soft: #5b5a44;
+  --ink-lighter: #7a7966;
+  --text-light: #d9d3b6;
+  
+  /* ========== Borders & Accents ========== */
+  --line: #ddd2ac;
+  --line-subtle: #e8dcc4;
+  --border-warm: #d4b896;
+  
+  /* ========== Shadows & Effects ========== */
+  --shadow: 0 10px 30px rgba(22, 49, 28, 0.18);
+  --shadow-deep: 0 16px 40px rgba(22, 49, 28, 0.25);
+  --shadow-soft: 0 4px 12px rgba(22, 49, 28, 0.1);
+  
+  /* ========== Typography ========== */
+  --font-display: "Playfair Display", "Noto Serif", serif;
+  --font-body: "Lora", "Noto Serif", serif;
+  --font-fallback: Georgia, serif;
+  
+  /* ========== Spacing ========== */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+  
+  /* ========== Border Radius ========== */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 999px;
+  
+  /* ========== Transitions ========== */
+  --transition-fast: 0.15s ease;
+  --transition-smooth: 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+  --transition-slow: 0.4s ease-in-out;
+}
+
+/* ========== Reset & Base Styles ========== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--cream);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+  letter-spacing: 0.2px;
+}
+
+/* ========== Typography ========== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+h1 {
+  font-size: 3.2rem;
+}
+
+h2 {
+  font-size: 2.2rem;
+  color: var(--deep-green);
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+p {
+  line-height: 1.7;
+  margin-bottom: 1em;
+}
+
+small,
+.text-small {
+  font-size: 0.875rem;
+  color: var(--ink-soft);
+}
+
+/* ========== Links ========== */
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--gold);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+/* ========== Buttons ========== */
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  padding: 0;
+  margin: 0;
+  transition: all var(--transition-fast);
+}
+
+button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ========== Images & Media ========== */
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+svg {
+  overflow: visible;
+}
+
+/* ========== Input Elements ========== */
+
+input,
+textarea,
+select {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* ========== Lists ========== */
+
+ul,
+ol {
+  list-style: none;
+}
+
+li {
+  margin-bottom: 0.5em;
+}
+
+/* ========== Blockquotes ========== */
+
+blockquote {
+  border-left: 4px solid var(--gold);
+  padding-left: var(--spacing-lg);
+  margin: var(--spacing-lg) 0;
+  font-style: italic;
+  color: var(--ink-soft);
+}
+
+/* ========== Code ========== */
+
+code,
+pre {
+  font-family: "Courier New", monospace;
+  background: rgba(22, 49, 28, 0.05);
+  border-radius: var(--radius-sm);
+  padding: 2px 6px;
+}
+
+pre {
+  padding: var(--spacing-md);
+  overflow-x: auto;
+}
+
+/* ========== Tables ========== */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: var(--spacing-lg) 0;
+}
+
+th,
+td {
+  padding: var(--spacing-md);
+  text-align: left;
+  border-bottom: 1px solid var(--line-subtle);
+}
+
+th {
+  background: rgba(22, 49, 28, 0.05);
+  font-weight: 600;
+  color: var(--deep-green);
+}
+
+/* ========== Utility Classes ========== */
+
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.text-muted {
+  color: var(--ink-soft);
+}
+
+.text-accent {
+  color: var(--gold);
+}
+
+.text-light {
+  color: var(--text-light);
+}
+
+.font-serif {
+  font-family: var(--font-display);
+}
+
+.font-sans {
+  font-family: var(--font-body);
+}
+
+.font-weight-bold {
+  font-weight: 700;
+}
+
+.font-weight-normal {
+  font-weight: 400;
+}
+
+.font-weight-light {
+  font-weight: 300;
+}
+
+.opacity-75 {
+  opacity: 0.75;
+}
+
+.opacity-50 {
+  opacity: 0.5;
+}
+
+.mt-0 { margin-top: 0; }
+.mt-1 { margin-top: var(--spacing-sm); }
+.mt-2 { margin-top: var(--spacing-md); }
+.mt-3 { margin-top: var(--spacing-lg); }
+.mt-4 { margin-top: var(--spacing-xl); }
+
+.mb-0 { margin-bottom: 0; }
+.mb-1 { margin-bottom: var(--spacing-sm); }
+.mb-2 { margin-bottom: var(--spacing-md); }
+.mb-3 { margin-bottom: var(--spacing-lg); }
+.mb-4 { margin-bottom: var(--spacing-xl); }
+
+.p-0 { padding: 0; }
+.p-1 { padding: var(--spacing-sm); }
+.p-2 { padding: var(--spacing-md); }
+.p-3 { padding: var(--spacing-lg); }
+.p-4 { padding: var(--spacing-xl); }
+
+/* ========== Scrollbar Styling (Chrome/Safari) ========== */
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--cream-2);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gold);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold-deep);
+}
+
+/* ========== Firefox Scrollbar ========== */
+
+* {
+  scrollbar-color: var(--gold) var(--cream-2);
+  scrollbar-width: thin;
+}
+
+/* ========== Selection ========== */
+
+::selection {
+  background: var(--gold);
+  color: #3a2205;
+}
+
+::-moz-selection {
+  background: var(--gold);
+  color: #3a2205;
+}
+
+/* ========== Print Styles ========== */
+
+@media print {
+  body {
+    background: white;
+  }
+
+  a {
+    text-decoration: underline;
+  }
+}
+
+/* ========== High Contrast Mode Support ========== */
+
+@media (prefers-contrast: more) {
+  --ink: #0a1208;
+  --deep-green: #0d1f14;
+  --deep-green-2: #162c1f;
+}
+
+/* ========== Reduced Motion Support ========== */
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ========== Dark Mode (optional) ========== */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --cream: #2a2420;
+    --cream-2: #3d362f;
+    --cream-card: #3d362f;
+    --ink: #f5edd7;
+    --ink-soft: #c9bfa5;
+  }
+
+  body {
+    background: #1a1410;
+    color: var(--ink);
+  }
+}

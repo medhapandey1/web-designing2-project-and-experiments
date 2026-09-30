@@ -1,0 +1,7 @@
+.foot-strip {
+  background: linear-gradient(180deg, var(--deep-green), var(--deep-green-2));
+  color: #cfc9ac;
+  text-align: center;
+  padding: 26px;
+  font-size: 0.85rem;
+}
